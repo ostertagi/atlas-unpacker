@@ -1,0 +1,14 @@
+
+====================
+git pull origin master
+======================
+git add .
+git commit -m "first commit"
+git push -u origin master
+======================
+git init
+git add .
+git commit -m "first commit"
+git remote add origin https://github.com/ostertagi/atlas-unpacker.git
+git push -u origin master
+================================
